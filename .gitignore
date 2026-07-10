@@ -1,0 +1,43 @@
+# Build output
+build/
+Debug/
+Release/
+
+# IDE files - Keil
+*.uvguix.*
+*.scvd
+*.uvoptx
+*.lst
+*.out
+*.axf
+*.htm
+*.dep
+*.crf
+*.o
+*.d
+*.iex
+*.tra
+*.map
+RTE/
+Listings/
+Objects/
+JLinkLog.txt
+*.bin
+
+# IDE files - VS Code (keep shared settings)
+.vscode/
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/c_cpp_properties.json
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Temp files
+C:/Temp/
